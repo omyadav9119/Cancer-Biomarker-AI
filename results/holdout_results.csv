@@ -1,0 +1,4 @@
+Model,n_test,n_test_healthy,best_params,Accuracy,Balanced_Accuracy,Precision,Sensitivity,Specificity,F1,ROC_AUC,TN,FP,FN,TP
+Logistic Regression,29,2,"{'clf__C': 1.0, 'select__k': 50}",1.0,1.0,1.0,1.0,1.0,1.0,1.0,2,0,0,27
+SVM,29,2,"{'clf__C': 0.1, 'clf__kernel': 'rbf', 'select__k': 50}",0.9655172413793104,0.9814814814814814,1.0,0.9629629629629629,1.0,0.9811320754716981,1.0,2,0,1,26
+Random Forest,29,2,"{'clf__max_depth': None, 'select__k': 50}",1.0,1.0,1.0,1.0,1.0,1.0,1.0,2,0,0,27

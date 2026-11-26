@@ -1,0 +1,16 @@
+Model,fpr,tpr
+Logistic Regression,0.0,0.0
+Logistic Regression,0.0,0.037037037037037035
+Logistic Regression,0.0,1.0
+Logistic Regression,1.0,1.0
+SVM,0.0,0.0
+SVM,0.0,0.037037037037037035
+SVM,0.0,1.0
+SVM,1.0,1.0
+Random Forest,0.0,0.0
+Random Forest,0.0,0.6296296296296297
+Random Forest,0.0,0.7777777777777778
+Random Forest,0.0,0.8148148148148148
+Random Forest,0.0,0.9259259259259259
+Random Forest,0.0,1.0
+Random Forest,1.0,1.0

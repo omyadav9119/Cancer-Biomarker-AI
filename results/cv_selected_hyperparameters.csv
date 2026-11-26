@@ -1,0 +1,46 @@
+Model,Repeat,Fold,clf__C,select__k,clf__kernel,clf__max_depth
+Logistic Regression,1,1,0.1,50,,
+Logistic Regression,1,2,1.0,50,,
+Logistic Regression,1,3,1.0,50,,
+Logistic Regression,1,4,1.0,50,,
+Logistic Regression,1,5,1.0,50,,
+Logistic Regression,2,1,1.0,50,,
+Logistic Regression,2,2,1.0,50,,
+Logistic Regression,2,3,0.1,50,,
+Logistic Regression,2,4,1.0,50,,
+Logistic Regression,2,5,1.0,50,,
+Logistic Regression,3,1,1.0,50,,
+Logistic Regression,3,2,1.0,50,,
+Logistic Regression,3,3,1.0,50,,
+Logistic Regression,3,4,1.0,50,,
+Logistic Regression,3,5,0.1,50,,
+SVM,1,1,0.1,50,linear,
+SVM,1,2,1,50,rbf,
+SVM,1,3,0.1,50,linear,
+SVM,1,4,0.1,50,linear,
+SVM,1,5,1,50,rbf,
+SVM,2,1,0.1,50,linear,
+SVM,2,2,0.1,50,linear,
+SVM,2,3,0.1,50,linear,
+SVM,2,4,0.1,50,linear,
+SVM,2,5,0.1,50,linear,
+SVM,3,1,0.1,50,linear,
+SVM,3,2,0.1,50,linear,
+SVM,3,3,0.1,50,linear,
+SVM,3,4,0.1,50,linear,
+SVM,3,5,0.1,50,linear,
+Random Forest,1,1,,50,,None
+Random Forest,1,2,,200,,None
+Random Forest,1,3,,50,,None
+Random Forest,1,4,,50,,None
+Random Forest,1,5,,200,,None
+Random Forest,2,1,,50,,None
+Random Forest,2,2,,50,,None
+Random Forest,2,3,,200,,None
+Random Forest,2,4,,50,,None
+Random Forest,2,5,,50,,None
+Random Forest,3,1,,50,,None
+Random Forest,3,2,,50,,None
+Random Forest,3,3,,50,,None
+Random Forest,3,4,,50,,None
+Random Forest,3,5,,50,,None

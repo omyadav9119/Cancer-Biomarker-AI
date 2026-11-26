@@ -1,0 +1,4 @@
+sample_id,true_label,class,subtype,Logistic Regression__score,Logistic Regression__pred,SVM__score,SVM__pred,Random Forest__score,Random Forest__pred
+TUM095,1,Cancer,Luminal A,-0.030074940865022937,0,0.9483650703429786,1,0.9733333333333334,1
+TUM118,1,Cancer,Luminal B,-1.8801237194102272,0,0.14115226156032623,1,0.9166666666666666,1
+H9,0,Healthy,Healthy,-11.157038109136527,0,-0.5130880776698853,0,0.6966666666666667,1

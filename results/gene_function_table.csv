@@ -1,0 +1,11 @@
+rank,feature_id,gene_symbol,gene_title,direction,log2FC,fdr_bh
+1,SH3GL3,SH3GL3,SH3-domain GRB2-like 3,Down in cancer,-6.357342863416338,2.825781054953877e-06
+2,AC092192.1,AC092192.1,,Down in cancer,-3.733989992008343,2.825781054953877e-06
+3,ALDH1L1,ALDH1L1,"aldehyde dehydrogenase 1 family, member L1",Down in cancer,-2.1703167455179715,2.825781054953877e-06
+4,TUSC5,TUSC5,tumor suppressor candidate 5,Down in cancer,-4.808067033841059,2.825781054953877e-06
+5,USHBP1,USHBP1,Usher syndrome 1C binding protein 1,Down in cancer,-1.5039770443122702,2.825781054953877e-06
+6,CCDC144CP,CCDC144CP,"coiled-coil domain containing 144C, pseudogene",Down in cancer,-3.1714963124348565,2.825781054953877e-06
+7,GPIHBP1,GPIHBP1,glycosylphosphatidylinositol anchored high density lipoprotein binding protein 1,Down in cancer,-4.518850109960649,2.825781054953877e-06
+8,TESC,TESC,tescalcin,Down in cancer,-3.7350146511217925,2.825781054953877e-06
+9,LOC101928896,LOC101928896,uncharacterized LOC101928896,Down in cancer,-1.0004314864432065,3.1167095379035486e-06
+10,MEFV,MEFV,Mediterranean fever,Down in cancer,-2.9153003871857703,2.825781054953877e-06

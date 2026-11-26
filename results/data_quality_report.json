@@ -1,0 +1,37 @@
+{
+  "n_samples": 141,
+  "n_probes_raw": 54673,
+  "missing_values": 0,
+  "duplicate_probe_ids": 0,
+  "duplicate_sample_ids": 0,
+  "value_min": -1.1083215475082397,
+  "value_max": 19.9991455078125,
+  "class_counts": {
+    "Cancer": 130,
+    "Healthy": 11
+  },
+  "subtype_counts": {
+    "TNBC": 41,
+    "Her2": 30,
+    "Luminal B": 30,
+    "Luminal A": 29,
+    "Healthy": 11
+  },
+  "sample_median_range": [
+    3.157042980194092,
+    3.705824613571167
+  ],
+  "low_correlation_outliers_z_below_-3": [
+    "TUM013"
+  ],
+  "annotation": "GPL570 gene symbols (max-mean probe per gene)",
+  "n_genes_after_collapse": 21655,
+  "n_features_after_variance_filter": 17324,
+  "pca_explained_variance_PC1_to_PC5": [
+    0.1729,
+    0.1072,
+    0.0631,
+    0.0437,
+    0.0373
+  ]
+}

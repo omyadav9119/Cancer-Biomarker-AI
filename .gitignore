@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# large files - regenerate with the scripts
+data/raw/
+data/processed/expression_matrix.csv
+data/processed/labeled_expression_matrix.csv
+data/processed/clean_matrix.pkl

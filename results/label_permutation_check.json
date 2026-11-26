@@ -1,0 +1,6 @@
+{
+  "real_auc": 1.0,
+  "null_auc_mean": 0.4787645687645688,
+  "null_auc_max": 0.6314685314685314,
+  "n_permutations": 30
+}
