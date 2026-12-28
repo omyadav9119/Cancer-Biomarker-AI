@@ -78,9 +78,6 @@ Real-label AUC = 1.000, versus a mean AUC of **0.479** (maximum 0.631) over 30 l
 ### 5.5 Top-10 biomarkers (composite of selection stability, model weight and permutation importance)
 SH3GL3, AC092192.1, ALDH1L1, TUSC5, USHBP1, CCDC144CP, GPIHBP1, TESC, LOC101928896, MEFV - all lower in cancer. The 50-gene panel contains 49 genes lower and 1 higher in cancer; several are adipocyte, lipid-metabolism or stromal genes (e.g. LEP, CIDEC, GPD1, TUSC5, GPIHBP1), which suggests the classifier partly detects **loss of normal fat/stromal tissue** rather than tumour-specific biology. See [`results/biological_interpretation_report.md`](results/biological_interpretation_report.md) for the full discussion and `results/pathway_enrichment.csv` for Enrichr results.
 
-### 5.6 Figures
-Generated in `results/figures/` and viewable in the dashboard: `qc_pca.png`, `qc_heatmap_top100.png`, `volcano_plot.png`, `model_comparison.png`, `roc_curves.png`, `confusion_matrices.png`, `biomarker_importance.png`. Add dashboard screenshots to `results/screenshots/` and link them here.
-
 > These are results on a single cohort for a research prototype - not a clinically validated diagnostic tool.
 
 ## 6. How to run
